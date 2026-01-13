@@ -1,0 +1,362 @@
+[
+  {
+    "action": "AUTOMATED_TEST",
+    "details": "Testing from automated script",
+    "timestamp": "2025-11-28T08:24:51"
+  },
+  {
+    "action": "batch_decrypt",
+    "details": "Batch decryption completed for folder: C:\\Singapore Polytechnic\\Year2 Semester 2\\Data Structures and Algorithm\\CA1\\CASE01",
+    "timestamp": "2025-11-23T20:42:54"
+  },
+  {
+    "action": "batch_decrypt",
+    "details": "Batch decryption completed for folder: C:\\Singapore Polytechnic\\Year2 Semester 2\\Data Structures and Algorithm\\CA1\\",
+    "timestamp": "2025-11-25T12:48:52"
+  },
+  {
+    "action": "batch_decrypt",
+    "details": "Batch decryption completed for folder: C:\\Singapore Polytechnic\\Year2 Semester 2\\Data Structures and Algorithm\\CA1_KaungMyatSan_2408655_2A22\\CASE01",
+    "timestamp": "2025-11-27T09:49:40"
+  },
+  {
+    "action": "batch_decrypt",
+    "details": "Batch decryption completed for folder: c:\\Singapore Polytechnic\\Year2 Semester 2\\Data Structures and Algorithm\\CA1_KaungMyatSan_2408655_2A22\\CASE01",
+    "timestamp": "2025-11-28T08:17:24"
+  },
+  {
+    "action": "batch_decrypt",
+    "details": "Batch decryption completed for folder: c:\\Singapore Polytechnic\\Year2 Semester 2\\Data Structures and Algorithm\\CA1_KaungMyatSan_2408655_2A22\\CASE01",
+    "timestamp": "2025-11-28T08:24:48"
+  },
+  {
+    "action": "batch_decrypt",
+    "details": "Batch decryption completed for folder: C:\\Singapore Polytechnic\\Year2 Semester 2\\Data Structures and Algorithm\\CA1_KaungMyatSan_2408655_2A22\\CASE01",
+    "timestamp": "2025-12-02T16:53:48"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run encrypt on file LittleStar.txt with keyword ZEBRAS",
+    "timestamp": "2025-11-18T01:50:15"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run decrypt on file Mystery.txt with keyword ZEBRAS",
+    "timestamp": "2025-11-23T19:50:20"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run encrypt on file LittleStar.txt with keyword NIGGA",
+    "timestamp": "2025-11-24T10:58:05"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "None",
+    "timestamp": "2025-11-24T11:00:54"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run encrypt on file LittleStar.txt with keyword SWAM",
+    "timestamp": "2025-11-25T16:21:10"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run encrypt on file LittleStar.txt with keyword ETHAN",
+    "timestamp": "2025-11-25T16:23:33"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run encrypt on file LittleStar.txt with keyword MONKEYTHREE",
+    "timestamp": "2025-11-25T16:25:41"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run encrypt on file LittleStar.txt with keyword NANVW",
+    "timestamp": "2025-11-26T23:08:32"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run encrypt on file g.txt with keyword GED.S",
+    "timestamp": "2025-11-27T13:22:24"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run encrypt on file a with keyword A",
+    "timestamp": "2025-11-27T13:40:15"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "None",
+    "timestamp": "2025-11-27T23:22:50"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "None",
+    "timestamp": "2025-11-27T23:22:58"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "None",
+    "timestamp": "2025-11-27T23:23:11"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run encrypt on file LittleStar.txt with keyword ZEBRAS",
+    "timestamp": "2025-11-27T23:24:52"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run encrypt on file LittleStar.txt with keyword ZEBRAS",
+    "timestamp": "2025-11-27T23:25:50"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run encrypt on file LittleStar.txt with keyword MONKEY",
+    "timestamp": "2025-11-28T08:17:21"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run decrypt on file Mystery.txt with keyword ZEBRAS",
+    "timestamp": "2025-11-28T08:17:22"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Cryptor cancelled by user.",
+    "timestamp": "2025-11-28T08:17:22"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run encrypt on file LittleStar.txt with keyword MONKEY",
+    "timestamp": "2025-11-28T08:23:42"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run decrypt on file Mystery.txt with keyword ZEBRAS",
+    "timestamp": "2025-11-28T08:23:42"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Cryptor failed: No File Specified.",
+    "timestamp": "2025-12-02T15:20:33"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run encrypt on file LittleStar.txt with keyword XAVIER",
+    "timestamp": "2025-12-02T15:22:18"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Run encrypt on file LittleStar.txt with keyword ZEBRAS",
+    "timestamp": "2025-12-02T16:51:49"
+  },
+  {
+    "action": "encrypt_decrypt",
+    "details": "Cryptor failed: Invalid Choice",
+    "timestamp": "2025-12-02T16:53:16"
+  },
+  {
+    "action": "freq_display",
+    "details": "Displayed frequency distribution for file: LittleStar.txt",
+    "timestamp": "2025-11-18T01:51:51"
+  },
+  {
+    "action": "freq_display",
+    "details": "Displayed frequency distribution for file: LittleStar.txt",
+    "timestamp": "2025-11-23T19:56:24"
+  },
+  {
+    "action": "freq_display",
+    "details": "Displayed frequency distribution for file: abc.txt",
+    "timestamp": "2025-11-25T12:52:29"
+  },
+  {
+    "action": "freq_display",
+    "details": "Displayed frequency distribution for file: LittleStar.txt",
+    "timestamp": "2025-11-27T09:49:02"
+  },
+  {
+    "action": "freq_display",
+    "details": "Displayed frequency distribution for file: LittleStar.txt",
+    "timestamp": "2025-11-27T13:38:14"
+  },
+  {
+    "action": "freq_display",
+    "details": "Displayed frequency distribution for file: LittleStar.txt",
+    "timestamp": "2025-11-27T13:38:57"
+  },
+  {
+    "action": "freq_display",
+    "details": "Displayed frequency distribution for file: LittleStar.txt",
+    "timestamp": "2025-11-27T13:40:28"
+  },
+  {
+    "action": "freq_display",
+    "details": "Displayed frequency distribution for file: LittleStar.txt",
+    "timestamp": "2025-11-27T23:26:06"
+  },
+  {
+    "action": "freq_display",
+    "details": "Displayed frequency distribution for file: LittleStar.txt",
+    "timestamp": "2025-11-27T23:26:14"
+  },
+  {
+    "action": "freq_display",
+    "details": "Displayed frequency distribution for file: LittleStar.txt",
+    "timestamp": "2025-11-28T08:17:20"
+  },
+  {
+    "action": "freq_display",
+    "details": "Freq Dist failed: File Not Found.",
+    "timestamp": "2025-11-28T08:17:20"
+  },
+  {
+    "action": "freq_display",
+    "details": "Freq Dist failed: File Not Found.",
+    "timestamp": "2025-11-28T08:17:33"
+  },
+  {
+    "action": "freq_display",
+    "details": "Displayed frequency distribution for file: LittleStar.txt",
+    "timestamp": "2025-11-28T08:23:41"
+  },
+  {
+    "action": "freq_display",
+    "details": "Displayed frequency distribution for file: LittleStar.txt",
+    "timestamp": "2025-12-02T16:52:17"
+  },
+  {
+    "action": "hello",
+    "details": "",
+    "timestamp": "2025-12-02T16:55:19"
+  },
+  {
+    "action": "infer_keyword",
+    "details": "Inferred keyword: ZEBRAS from file: Mystery.txt",
+    "timestamp": "2025-11-23T20:42:41"
+  },
+  {
+    "action": "infer_keyword",
+    "details": "Inferred keyword: ZEBRAS from file: Mystery.txt",
+    "timestamp": "2025-11-28T08:17:23"
+  },
+  {
+    "action": "infer_keyword",
+    "details": "Inferred keyword: ZEBRAS from file: Mystery.txt",
+    "timestamp": "2025-11-28T08:24:47"
+  },
+  {
+    "action": "infer_keyword",
+    "details": "Inferred keyword: ZEBRAS from file: Mystery.txt",
+    "timestamp": "2025-12-02T16:52:47"
+  },
+  {
+    "action": "infer_keyword",
+    "details": "Infer Cipher failed: File Not Found.",
+    "timestamp": "2025-12-02T16:53:04"
+  },
+  {
+    "action": "infer_keyword_error",
+    "details": "[Errno 2] No such file or directory: ''",
+    "timestamp": "2025-11-27T13:21:55"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Brute-force keyword finding completed on file: Mystery.txt with 45164 keywords and best keyword: ZEBRAS",
+    "timestamp": "2025-11-23T21:21:36"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Brute-force keyword finding completed on file: Mystery.txt with 45164 keywords and best keyword: ZEBRAS",
+    "timestamp": "2025-11-23T21:32:37"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Brute-force keyword finding completed on file: Mys.txt with 45164 keywords and best keyword: OIK",
+    "timestamp": "2025-11-24T10:59:38"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Brute-force keyword finding completed on file: Mystery.txt with 45164 keywords and best keyword: ZEBRAS",
+    "timestamp": "2025-11-25T16:20:38"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Brute-force keyword finding completed on file: swam.txt with 45164 keywords and best keyword: VAMP",
+    "timestamp": "2025-11-25T16:23:19"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "None",
+    "timestamp": "2025-11-25T16:25:47"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Brute-force keyword finding completed on file: Mystery.txt with 45164 keywords and best keyword: ZEBRAS",
+    "timestamp": "2025-11-26T20:27:12"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Brute-force keyword finding completed on file: enc.txt with 45300 keywords and best keyword: NATU",
+    "timestamp": "2025-11-26T23:09:21"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Brute-force keyword finding completed on file: Mystery.txt with 45300 keywords and best keyword: ZEBRAS",
+    "timestamp": "2025-11-27T09:50:41"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Brute-force keyword finding completed on file: Mystery.txt with 45300 keywords and best keyword: ZEBRAS",
+    "timestamp": "2025-11-27T14:54:07"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Smart keyword generation cancelled: no file",
+    "timestamp": "2025-11-28T08:17:24"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Brute-force keyword finding completed on file: Mystery.txt with 55752 keywords and best keyword: ZEBRAS",
+    "timestamp": "2025-11-28T08:17:28"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Smart keyword generation cancelled: no file",
+    "timestamp": "2025-11-28T08:24:49"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Smart keyword generation cancelled: invalid number",
+    "timestamp": "2025-12-02T15:21:20"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Brute-force keyword finding completed on file: Mystery.txt with 45300 keywords and best keyword: ZEBRAS",
+    "timestamp": "2025-12-02T15:21:50"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Brute-force keyword finding completed on file: xavier.txt with 45300 keywords and best keyword: XYRID",
+    "timestamp": "2025-12-02T15:22:41"
+  },
+  {
+    "action": "smart_keyword_generation",
+    "details": "Brute-force keyword finding completed on file: Mystery.txt with 45300 keywords and best keyword: ZEBRAS",
+    "timestamp": "2025-12-02T16:55:00"
+  },
+  {
+    "action": "smart_keyword_generation_error",
+    "details": "'charmap' codec can't encode character '\\u2713' in position 24: character maps to <undefined>",
+    "timestamp": "2025-11-28T08:17:24"
+  },
+  {
+    "action": "smart_keyword_generation_error",
+    "details": "'charmap' codec can't encode character '\\u2713' in position 24: character maps to <undefined>",
+    "timestamp": "2025-11-28T08:24:49"
+  },
+  {
+    "action": "TEST_ACTION",
+    "details": "This is a test entry",
+    "timestamp": "2025-11-28T08:17:29"
+  }
+]
